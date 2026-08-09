@@ -19,7 +19,7 @@
 
 ## 릴리스 자산
 
-최신순입니다 (2026-08-06 기준, 릴리스 5건 전부).
+최신순입니다 (2026-08-09 기준, 릴리스 5건 전부).
 
 | 릴리스 태그 | 파일 | 원본 | 사용처 |
 |---|---|---|---|
@@ -27,7 +27,7 @@
 | [`gsasii-win-v1`](https://github.com/sejuone-cloud/asset/releases/tag/gsasii-win-v1) | `gsasii-bundle-win_64_p3.11_n1.26.zip` | [GSAS-II](https://github.com/AdvancedPhotonSource/GSAS-II) (win_64 / py3.11 / numpy 1.26) | XRD 워크벤치가 GSAS-II 를 한 번에 받는 오프라인 번들 |
 | [`meeting-agent-models-ko-v1`](https://github.com/sejuone-cloud/asset/releases/tag/meeting-agent-models-ko-v1) | `meeting-agent-models-ko.zip`, `pyannote-diarization-community-1.zip`, `SHA256SUMS-models.txt` | WhisperX · [pyannote speaker-diarization-community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) | 회의록 도구 첫 실행 시 자동 다운로드 (HuggingFace 계정 불필요) |
 | [`timesfm-2.5-200m`](https://github.com/sejuone-cloud/asset/releases/tag/timesfm-2.5-200m) | `config.json`, `model.safetensors` | [google/timesfm-2.5-200m-pytorch](https://huggingface.co/google/timesfm-2.5-200m-pytorch) | 예비품 수요예측 TimesFM |
-| [`models`](https://github.com/sejuone-cloud/asset/releases/tag/models) | `cpsam`, `cpsam_fp16` | [mouseland/cellpose-sam](https://huggingface.co/mouseland/cellpose-sam/resolve/main/cpsam) | SEM 워크벤치 CPSAM 분석 |
+| [`models`](https://github.com/sejuone-cloud/asset/releases/tag/models) | `cpsam`, `cpsam_fp16`, `cpsam_v2_fp16`, `cpdino_vitb_fp16`, DINOv3 wheel/source/license | [mouseland/cellpose-sam](https://huggingface.co/mouseland/cellpose-sam), [facebookresearch/dinov3](https://github.com/facebookresearch/dinov3) | SEM 워크벤치의 CPSAM/CPSAM v2/CPDINO-ViT-B 선택 분석 |
 
 새 자산을 올리면 **이 표도 같이 갱신합니다.** 표에 없는 릴리스가 생기면
 받는 쪽 스크립트가 어느 태그를 참조하는지 추적할 수 없게 됩니다.
@@ -42,5 +42,7 @@ https://github.com/sejuone-cloud/asset/releases/download/<tag>/<file>
 
 ```text
 https://github.com/sejuone-cloud/asset/releases/download/models/cpsam_fp16
+https://github.com/sejuone-cloud/asset/releases/download/models/cpsam_v2_fp16
+https://github.com/sejuone-cloud/asset/releases/download/models/cpdino_vitb_fp16
 https://github.com/sejuone-cloud/asset/releases/download/timesfm-2.5-200m/model.safetensors
 ```
