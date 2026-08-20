@@ -1,4 +1,4 @@
 {
   "name": "sejuone-cloud analysis workbench",
-  "install": "bash .cursor/install.sh"
+  "install": "if [ -f .cursor/install.sh ]; then bash .cursor/install.sh; else bash /agent/repos/asset/.cursor/install.sh; fi"
 }
