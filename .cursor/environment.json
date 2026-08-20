@@ -1,0 +1,4 @@
+{
+  "name": "sejuone-cloud analysis workbench",
+  "install": "bash .cursor/install.sh"
+}
