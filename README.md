@@ -19,10 +19,11 @@
 
 ## 릴리스 자산
 
-최신순입니다 (2026-08-09 기준, 릴리스 5건 전부).
+최신순입니다 (2026-08-23 기준, 릴리스 6건 전부).
 
 | 릴리스 태그 | 파일 | 원본 | 사용처 |
 |---|---|---|---|
+| [`batterybert-cner-v1`](https://github.com/sejuone-cloud/asset/releases/tag/batterybert-cner-v1) | `config.json`, `pytorch_model.bin`, `tokenizer.json`, `tokenizer_config.json`, `special_tokens_map.json`, `vocab.txt` | [batterydata/bde-cner-batteryonlybert-uncased-base](https://huggingface.co/batterydata/bde-cner-batteryonlybert-uncased-base) (MIT) | `pgpt-paper-agent` 초록 소재 CNER. 사내망에서 Hugging Face가 막힐 때 |
 | [`torch-cu121-win-py311`](https://github.com/sejuone-cloud/asset/releases/tag/torch-cu121-win-py311) | `torch.part1`, `torch.part2`, `torchvision.bin`, `manifest.txt` | [download.pytorch.org](https://download.pytorch.org/whl/cu121) (CUDA 12.1 / Windows / py3.11) | 사내망에서 pytorch.org 가 막혔을 때 `START.bat` 이 자동 사용 |
 | [`gsasii-win-v1`](https://github.com/sejuone-cloud/asset/releases/tag/gsasii-win-v1) | `gsasii-bundle-win_64_p3.11_n1.26.zip` | [GSAS-II](https://github.com/AdvancedPhotonSource/GSAS-II) (win_64 / py3.11 / numpy 1.26) | XRD 워크벤치가 GSAS-II 를 한 번에 받는 오프라인 번들 |
 | [`meeting-agent-models-ko-v1`](https://github.com/sejuone-cloud/asset/releases/tag/meeting-agent-models-ko-v1) | `meeting-agent-models-ko.zip`, `pyannote-diarization-community-1.zip`, `SHA256SUMS-models.txt` | WhisperX · [pyannote speaker-diarization-community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) | 회의록 도구 첫 실행 시 자동 다운로드 (HuggingFace 계정 불필요) |
@@ -45,4 +46,5 @@ https://github.com/sejuone-cloud/asset/releases/download/models/cpsam_fp16
 https://github.com/sejuone-cloud/asset/releases/download/models/cpsam_v2_fp16
 https://github.com/sejuone-cloud/asset/releases/download/models/cpdino_vitb_fp16
 https://github.com/sejuone-cloud/asset/releases/download/timesfm-2.5-200m/model.safetensors
+https://github.com/sejuone-cloud/asset/releases/download/batterybert-cner-v1/pytorch_model.bin
 ```
