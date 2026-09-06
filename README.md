@@ -19,10 +19,11 @@
 
 ## 릴리스 자산
 
-아래는 주요 릴리스 자산입니다. PBT 항목은 2026-09-06에 추가했습니다.
+아래는 주요 릴리스 자산입니다. PBT·Llama 항목은 2026-09-06에 추가했습니다.
 
 | 릴리스 태그 | 파일 | 원본 | 사용처 |
 |---|---|---|---|
+| [`llama-3.1-8b-instruct-v1`](https://github.com/sejuone-cloud/asset/releases/tag/llama-3.1-8b-instruct-v1) | 원본 가중치 파일 10개(분할 포함), 토크나이저·설정, 다운로드 스크립트, 라이선스·해시 | [Meta Llama 3.1 8B Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) (Llama 3.1 Community License) | PBT 조건 임베딩용 모델. **Built with Llama** |
 | [`pbt-mix-large-v1`](https://github.com/sejuone-cloud/asset/releases/tag/pbt-mix-large-v1) | `PBT_checkpoints.zip`, `aging_condition_prompt_embeddings.zip`, 출처·SHA256 파일 | [Official pretrained checkpoints of PBT](https://zenodo.org/records/17972780) (CC BY 4.0) | PBT MIX_large 공개 사전학습 가중치 3 seeds와 공개 조건 임베딩 |
 | [`batterybert-cner-v1`](https://github.com/sejuone-cloud/asset/releases/tag/batterybert-cner-v1) | `config.json`, `pytorch_model.bin`, `tokenizer.json`, `tokenizer_config.json`, `special_tokens_map.json`, `vocab.txt` | [batterydata/bde-cner-batteryonlybert-uncased-base](https://huggingface.co/batterydata/bde-cner-batteryonlybert-uncased-base) (MIT) | `pgpt-paper-agent` 초록 소재 CNER. 사내망에서 Hugging Face가 막힐 때 |
 | [`torch-cu121-win-py311`](https://github.com/sejuone-cloud/asset/releases/tag/torch-cu121-win-py311) | `torch.part1`, `torch.part2`, `torchvision.bin`, `manifest.txt` | [download.pytorch.org](https://download.pytorch.org/whl/cu121) (CUDA 12.1 / Windows / py3.11) | 사내망에서 pytorch.org 가 막혔을 때 `START.bat` 이 자동 사용 |
