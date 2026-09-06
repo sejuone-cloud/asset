@@ -19,10 +19,11 @@
 
 ## 릴리스 자산
 
-최신순입니다 (2026-08-23 기준, 릴리스 6건 전부).
+아래는 주요 릴리스 자산입니다. PBT 항목은 2026-09-06에 추가했습니다.
 
 | 릴리스 태그 | 파일 | 원본 | 사용처 |
 |---|---|---|---|
+| [`pbt-mix-large-v1`](https://github.com/sejuone-cloud/asset/releases/tag/pbt-mix-large-v1) | `PBT_checkpoints.zip`, `aging_condition_prompt_embeddings.zip`, 출처·SHA256 파일 | [Official pretrained checkpoints of PBT](https://zenodo.org/records/17972780) (CC BY 4.0) | PBT MIX_large 공개 사전학습 가중치 3 seeds와 공개 조건 임베딩 |
 | [`batterybert-cner-v1`](https://github.com/sejuone-cloud/asset/releases/tag/batterybert-cner-v1) | `config.json`, `pytorch_model.bin`, `tokenizer.json`, `tokenizer_config.json`, `special_tokens_map.json`, `vocab.txt` | [batterydata/bde-cner-batteryonlybert-uncased-base](https://huggingface.co/batterydata/bde-cner-batteryonlybert-uncased-base) (MIT) | `pgpt-paper-agent` 초록 소재 CNER. 사내망에서 Hugging Face가 막힐 때 |
 | [`torch-cu121-win-py311`](https://github.com/sejuone-cloud/asset/releases/tag/torch-cu121-win-py311) | `torch.part1`, `torch.part2`, `torchvision.bin`, `manifest.txt` | [download.pytorch.org](https://download.pytorch.org/whl/cu121) (CUDA 12.1 / Windows / py3.11) | 사내망에서 pytorch.org 가 막혔을 때 `START.bat` 이 자동 사용 |
 | [`gsasii-win-v1`](https://github.com/sejuone-cloud/asset/releases/tag/gsasii-win-v1) | `gsasii-bundle-win_64_p3.11_n1.26.zip` | [GSAS-II](https://github.com/AdvancedPhotonSource/GSAS-II) (win_64 / py3.11 / numpy 1.26) | XRD 워크벤치가 GSAS-II 를 한 번에 받는 오프라인 번들 |
